@@ -1,0 +1,34 @@
+ANALIZADOR DE DATOS CON PYTHON
+
+--Descripción 
+
+-Este proyecto es un analizador básico de datos en Python que permite cargar archivos CSV
+-Explorar su contenido y generar visualizaciones simples.
+-esta pensado como un proyecto enfocado en el manejo de datos reales errores comunes y visualización.
+
+--se utilizo
+-Python 3
+-Pandas
+-Matplotlib
+
+--funcionalidades
+carga de archivos CSV (incluyendo archivos con codificación latin-1), visualiza las primeras filas del dataset, identifica de manera automática columnas numéricas y generara un histograma de la primera columna numérica.
+
+--Como ejecutar el proyecto
+-Clona el siguiente repositorio o descarga los archivos:
+
+git clone https://github.com/tu_usuario/Analisis_de_datos.git
+
+-instala pandas y matplotlib (en caso de no contar con ellos).
+en mi caso lo realice en Visual estudio, ve a la terminal y pon:
+
+Python -m pip install pandas matplotlib
+
+-coloca tu archivo CSV en la carpeta del proyecto
+-ejecuta el script:
+
+python Analisis_de_datos.py
+
+
+Autor
+Victor Hugo Inda de la O
